@@ -20,7 +20,7 @@ use MyParcelBE\Magento\Model\Sales\MagentoShipmentCollection;
  * @link        /magento
  * @since       File available since Release v0.1.0
  */
-class CreateAndPrintMyParcelTrack extends \Magento\Framework\App\Action\Action
+class CreateAndPrintMyParcelTrack extends \Magento\Backend\App\Action
 {
     const PATH_MODEL_ORDER = 'Magento\Sales\Model\Order';
     const PATH_URI_SHIPMENT_INDEX = 'sales/shipment/index';
