@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file. See
 [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [4.15.6](https://github.com/myparcelbe/magento/compare/4.15.5...4.15.6) (2026-12-16)
+
+### :bug: Bug Fixes
+
+* extend backend action base class in adminhtml controllers ([#96](https://github.com/myparcelbe/magento/issues/96)) ([7b64814](https://github.com/myparcelbe/magento/commit/7b648147ca05078aa782fcb98de94703f8b00153))
+
 ## 4.15.5 (2026-05-19)
 
 ### Bug Fixes
