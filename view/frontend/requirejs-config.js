@@ -1,5 +1,3 @@
-/* eslint-disable max-len,no-unused-vars */
-
 /**
  * Override Magento classes.
  *
