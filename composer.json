@@ -35,9 +35,6 @@
     "myparcelnl/sdk": "^v7.13.1",
     "magento/framework": ">=101.0.8 <102 || >=102.0.1"
   },
-  "require-dev": {
-    "phpunit/phpunit": "^4.8"
-  },
   "autoload": {
     "files": [
       "registration.php"
