@@ -179,7 +179,7 @@ importers:
         version: 7.0.2(supports-color@7.2.0)(typescript@4.9.5)
       '@types/knockout':
         specifier: ^3.4.72
-        version: 3.4.77
+        version: 3.4.79
       node:
         specifier: runtime:^24.21
         version: runtime:24.22.3
@@ -353,8 +353,8 @@ packages:
     resolution: {integrity: sha512-tlqY9xq5ukxTUZBmoOp+m61cqwQD5pHJtFY3Mn8CA8ps6yghLH/Hw8UPdqg4OLmFW3IFlcXnQNmo/dh8HzXYIQ==}
     engines: {node: '>=18'}
 
-  '@types/knockout@3.4.77':
-    resolution: {integrity: sha512-RpujDayUysbJlpygCxDnMSOp7DeUIROcoIW0Xf85YkqoZ/DE5R2R4TcFhbgLaGTM5bi4QLTVSG/DUUc0wL4KmQ==}
+  '@types/knockout@3.4.79':
+    resolution: {integrity: sha512-jZXdMz5vDI4lE3jddr2Sk/Zm2t7ReuwYkwpE9PkHKSfGjFroY462Cce96BWG6gxR+6cOk0E+I09xidLLHTwIeA==}
 
   '@types/normalize-package-data@2.4.4':
     resolution: {integrity: sha512-37i+OaWTh9qeK4LSHPsyRC7NahnGotNuZvjLSgcPzblpHB3rrCJxAOgI5gCdKm7coonsaX1Of0ILiTcnZjbfxA==}
@@ -1851,7 +1851,7 @@ snapshots:
 
   '@sindresorhus/merge-streams@4.0.0': {}
 
-  '@types/knockout@3.4.77': {}
+  '@types/knockout@3.4.79': {}
 
   '@types/normalize-package-data@2.4.4': {}
 
